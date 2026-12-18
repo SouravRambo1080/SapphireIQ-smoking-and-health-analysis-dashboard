@@ -41,7 +41,7 @@ All KPI measures are linked dynamically to `Enriched_Data`:
 ## 5. Dashboard preview
 ![Executive Overview Dashboard](screenshots/dashboard.png)
 
-![Top Conditions & Regional Mix](screenshots/dashboard_page2.png)
+![Top Conditions & Regional Mix](screenshots/dashboard 2.png)
 
 A printable multi-page PDF export is also available at `screenshots/dashboard.pdf`.
 
